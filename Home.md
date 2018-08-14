@@ -6,7 +6,7 @@ Welcome to the PWM_StatisticalModel wiki!
 * matplolib
 
 ## Running script
-python positional_bias.py [seq1_file] [seq2_file] [size_of_smallRNA] [p_Val]
+python positional_bias.py [seq1_file] [seq2_file] [size_of_smallRNA] [p_val]
 * For example, `python positional_bias.py phasiRNAs.txt hc-siRNAs.txt 24 0.001`
 
 ## Output:
