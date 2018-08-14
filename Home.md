@@ -1,5 +1,5 @@
 Welcome to the PWM_StatisticalModel wiki!
 
 
-![phasiRNAs](PWM_StatisticalModel/phasiRNAs.png)
-![hc-siRNAs](PWM_StatisticalModel/phasiRNAs.png)
+![phasiRNAs](https://github.com/pupatel/PWM_StatisticalModel/blob/master/phasiRNAs.png)
+![hc-siRNAs](https://github.com/pupatel/PWM_StatisticalModel/blob/master/hc-siRNAs.png)
