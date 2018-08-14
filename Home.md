@@ -6,7 +6,7 @@ Welcome to the PWM_StatisticalModel wiki!
 * matplolib
 
 ## Running script
-`python positional_bias.py`
+`python positional_bias.py phasiRNAs.txt hc-siRNAs.txt`
 
 ## Output:
 
